@@ -1,0 +1,11 @@
+{
+    "name": "barangay/information-resident-system",
+    "description": "Barangay Information and Resident System",
+    "type": "project",
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "classmap": ["config/", "includes/"]
+    }
+}
